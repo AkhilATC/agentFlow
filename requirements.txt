@@ -4,3 +4,5 @@ llama-index
 llama-index-llms-ollama
 requests
 llama-index-embeddings-huggingface
+langchain
+llama-index-llms-openai-like
